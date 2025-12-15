@@ -1,0 +1,69 @@
+*{
+    background-color: rgb(236, 226, 137);
+ }
+ .app {
+  max-width: 500px;
+  margin: 40px auto;
+  }
+ 
+ 
+ .app__title {
+  text-align: center;
+ }
+ 
+ 
+ .app__empty {
+  text-align: center;
+  color: rgb(202, 78, 78);
+ }
+ 
+ 
+ .form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+ }
+ 
+ 
+ .form__input {
+  padding: 10px;
+ }
+ 
+ 
+ .form__btn {
+  padding: 10px;
+  cursor: pointer;
+  background: rgb(158, 158, 223);
+ }
+ 
+ 
+ .form__btn:hover {
+  background: rgb(81, 104, 231);
+ }
+ 
+ 
+ .list {
+  margin-top: 20px;
+ }
+ 
+ 
+ .item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid #000;
+  margin-bottom: 10px;
+ }
+ 
+ 
+ .item__delete {
+  cursor: pointer;
+  background: none;
+  border: none;
+ }
+ 
+ 
+ .item__delete:hover {
+  color: red;
+ }
+ 
